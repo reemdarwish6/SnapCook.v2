@@ -1,0 +1,24 @@
+names:
+- Beef
+- Cabbage
+- Carrot
+- Chicken
+- Cucumber
+- Egg
+- Eggplant
+- Leek
+- Onion
+- Pork
+- Potato
+- Radish
+- Tomato
+nc: 13
+roboflow:
+  license: CC BY 4.0
+  project: food-ingredients-detection-nxe34
+  url: https://universe.roboflow.com/nutrilens-qvsz6/food-ingredients-detection-nxe34/dataset/3
+  version: 3
+  workspace: nutrilens-qvsz6
+test: ../test/images
+train: ../train/images
+val: ../valid/images

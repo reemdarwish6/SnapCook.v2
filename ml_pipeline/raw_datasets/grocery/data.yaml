@@ -1,0 +1,18 @@
+names:
+- Apples
+- Bananas
+- Bread
+- Carrot
+- Cheese
+- Cucumber
+- Tomatoes
+nc: 7
+roboflow:
+  license: CC BY 4.0
+  project: grocery-products-detection
+  url: https://universe.roboflow.com/innopolis-university-5kqay/grocery-products-detection/dataset/1
+  version: 1
+  workspace: innopolis-university-5kqay
+test: ../test/images
+train: ../train/images
+val: ../valid/images

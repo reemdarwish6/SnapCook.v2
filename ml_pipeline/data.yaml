@@ -1,0 +1,54 @@
+# SnapCook Unified Food Detection Dataset
+# ----------------------------------------
+# Merged from three Roboflow Universe datasets:
+#   1. Food Ingredients Detection (NutriLens, CC BY 4.0)
+#      https://universe.roboflow.com/nutrilens-qvsz6/food-ingredients-detection-nxe34
+#   2. Freshness Fruits and Vegetables (college, CC BY 4.0)
+#      https://universe.roboflow.com/college-74jj5/freshness-fruits-and-vegetables
+#   3. Grocery Products Detection (Innopolis University)
+#      https://universe.roboflow.com/innopolis-university-5kqay/grocery-products-detection
+#
+# Merged and remapped by Reem Darwish, W1949300
+# University of Westminster Final Year Project 2025/2026
+
+path: C:/Users/reemd/SnapCook/ml_pipeline/datasets
+train: train/images
+val:   val/images
+test:  test/images
+
+nc: 30
+
+names:
+  # ── From Dataset 1: Food Ingredients ──────────────
+  0:  tomato
+  1:  carrot
+  2:  chicken
+  3:  egg
+  4:  potato
+  5:  onion
+  6:  cucumber
+  7:  cabbage
+  8:  eggplant
+  9:  beef
+  10: leek
+  11: pork
+  12: radish
+  # ── From Dataset 2: Fresh items ───────────────────
+  13: fresh_apple
+  14: fresh_banana
+  15: fresh_bellpepper
+  16: fresh_carrot
+  17: fresh_cucumber
+  18: fresh_mango
+  19: fresh_orange
+  20: fresh_potato
+  # ── From Dataset 2: Rotten items (waste detection) ─
+  21: rotten_apple
+  22: rotten_banana
+  23: rotten_carrot
+  24: rotten_cucumber
+  25: rotten_mango
+  26: rotten_orange
+  27: rotten_potato
+  28: rotten_tomato
+  29: rotten_bellpepper
