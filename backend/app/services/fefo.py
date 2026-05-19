@@ -13,7 +13,6 @@ An ingredient expiring in 0 days scores 2.5.
 An ingredient expiring in 5+ days scores 1.0.
 """
 
-# Configuration constants — named so they can be explained in a viva
 WARNING_DAYS    = 5    # Days before expiry at which urgency bonus begins
 URGENCY_WEIGHT  = 1.5  # Maximum additional score for a same-day expiry match
 MIN_MATCH_RATIO = 0.3  # Recipes below 30% ingredient match are excluded
